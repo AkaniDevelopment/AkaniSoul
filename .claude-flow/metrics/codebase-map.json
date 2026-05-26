@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-05-26T14:51:30.900Z",
+  "projectRoot": "/Users/lassegrone/akani/plugins/AkaniSoul",
+  "structure": {
+    "hasPackageJson": false,
+    "hasTsConfig": false,
+    "hasClaudeConfig": true,
+    "hasClaudeFlow": true
+  },
+  "scannedAt": 1779807090900
+}

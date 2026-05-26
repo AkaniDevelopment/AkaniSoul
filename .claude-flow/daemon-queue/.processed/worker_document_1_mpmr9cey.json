@@ -1,0 +1,7 @@
+{
+  "workerId": "worker_document_1_mpmr9cey",
+  "trigger": "document",
+  "context": "default",
+  "priority": "normal",
+  "enqueuedAt": "2026-05-26T14:53:30.010Z"
+}
