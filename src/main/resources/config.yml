@@ -1,0 +1,9 @@
+server-name: "citybuild"
+
+database:
+  host: "172.18.0.1"
+  port: 3306
+  database: "s1_mcdata"
+  username: "mc"
+  password: "passwort"
+  pool-size: 5

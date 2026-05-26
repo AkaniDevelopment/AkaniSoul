@@ -1,0 +1,42 @@
+name: AkaniSoul
+description: Fairy-Souls system for Akani Network
+version: '1.0.0'
+main: eu.akani.akanisoul.AkaniSoul
+api-version: '1.21'
+load: POSTWORLD
+authors: [ Akani ]
+
+depend: []
+softdepend: [ LuckPerms, PlaceholderAPI ]
+
+commands:
+  souls:
+    description: Open the souls GUI
+    permission: akanisoul.use
+    usage: /souls
+  soulplace:
+    description: Toggle placement mode
+    permission: akanisoul.place
+    usage: /soulplace
+  soulremove:
+    description: Remove targeted soul
+    permission: akanisoul.remove
+    usage: /soulremove
+  souladmin:
+    description: Admin commands
+    permission: akanisoul.admin
+    usage: /souladmin <reload>
+
+permissions:
+  akanisoul.use:
+    description: Open the souls GUI
+    default: true
+  akanisoul.place:
+    description: Place and register souls
+    default: op
+  akanisoul.remove:
+    description: Remove registered souls
+    default: op
+  akanisoul.admin:
+    description: Admin commands
+    default: op
